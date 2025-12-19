@@ -68,3 +68,18 @@ Le serveur démarre sur `http://localhost:5000`
 ### Professionnels
 - `GET /pro_sante/<id>` - Profil professionnel
 - `PUT /pro_sante/<id>` - Modifier profil
+
+### Messagerie
+- `GET /conversations/<user_id>` - Liste des conversations d'un utilisateur
+- `GET /messages/<convo_id>` - Liste des messages d'une conversation
+- `POST /messages` - Envoyer un nouveau message
+- `PUT /messages/<id>/read` - Marquer un message comme lu
+
+### Demandes d'Accès & Consultations
+- `GET /access-request/doctor/<id>` - Liste des demandes d'accès d'un médecin
+- `GET /access-request/patient/<id>` - Liste des demandes pour un patient
+- `POST /access-request` - Créer une nouvelle demande d'accès
+- `PUT /access-request/<id>` - Approuver/Refuser une demande (Crée une consultation si approuvé)
+- `GET /doctor-patients/<id>` - Liste des patients actifs (sous consultation) d'un médecin
+- `GET /check-consultation` - Vérifier si un médecin a accès à un patient
+- `POST /consultation` - Créer manuellement une consultation
